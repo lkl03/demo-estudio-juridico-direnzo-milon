@@ -1,2 +1,7 @@
-# demo-estudio-juridico-direnzo-milon
-Demo web para Estudio Jurídico Direnzo Milon — diseñada por eterlab.
+# Estudio Jurídico Direnzo Milon
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
